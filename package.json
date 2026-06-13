@@ -1,0 +1,29 @@
+{
+  "name": "branding-with-md-aziz",
+  "version": "1.0.0",
+  "description": "Production-ready digital marketing website using PERN stack",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build --workspaces",
+    "start": "concurrently \"npm run start -w backend\" \"npm run start -w frontend\""
+  },
+  "keywords": [
+    "digital-marketing",
+    "pern-stack",
+    "react",
+    "express",
+    "postgresql",
+    "web-design"
+  ],
+  "author": "MD Aziz",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
